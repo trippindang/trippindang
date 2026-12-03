@@ -59,8 +59,8 @@ Hey, I'm **Nicholas Abel**. Currently studying Informatics and mostly focusing o
 ### GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=trippindang&show_icons=true&theme=tokyonight&hide_border=false" alt="GitHub Stats" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=trippindang&layout=compact&theme=tokyonight&hide_border=false" alt="Top Languages" width="49%" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=trippindang&show_icons=true&theme=tokyonight&hide_border=false" alt="GitHub Stats" width="49%" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=trippindang&layout=compact&theme=tokyonight&hide_border=false" alt="Top Languages" width="49%" />
 </p>
 
 <p align="center">
@@ -72,5 +72,5 @@ Hey, I'm **Nicholas Abel**. Currently studying Informatics and mostly focusing o
 ### Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=trippindang&theme=tokyonight" alt="Contribution Graph" width="100%" />
+  <img src="https://ashutosh00710.github.io/github-readme-activity-graph/graph?username=trippindang&theme=tokyonight" alt="Contribution Graph" width="100%" />
 </p>

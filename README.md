@@ -20,9 +20,19 @@
 
 Hey, I'm **Nicholas Abel**. Currently studying Informatics and mostly focusing on **Back-End Development**. I like tinkering with system architecture, building efficient APIs, and making sure everything behind the scenes runs smoothly.
 
-* **Back-End Systems:** Into database design, REST APIs, and server stuff.
-* **Always Learning:** Constantly picking up new tech and tools to write cleaner code.
-* **Problem Solving:** Enjoy turning messy logic into simple, workable code.
+- **Back-End Systems:** Into database design, REST APIs, and server stuff.
+- **Always Learning:** Constantly picking up new tech and tools to write cleaner code.
+- **Problem Solving:** Enjoy turning messy logic into simple, workable code.
+
+---
+
+### Live Portfolio
+
+<p align="center">
+  <a href="https://about-nicholas-abel-lac.vercel.app/" target="_blank">
+    <img src="https://api.microlink.io/?url=https%3A%2F%2Fabout-nicholas-abel-lac.vercel.app%2F&screenshot=true&meta=false&embed=screenshot.url" alt="Nicholas Abel Portfolio Preview" width="100%" />
+  </a>
+</p>
 
 ---
 
@@ -52,25 +62,4 @@ Hey, I'm **Nicholas Abel**. Currently studying Informatics and mostly focusing o
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="vscode" width="40" height="40"/>
-</p>
-
----
-
-### GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=trippindang&show_icons=true&theme=tokyonight&hide_border=false" alt="GitHub Stats" width="49%" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=trippindang&layout=compact&theme=tokyonight&hide_border=false" alt="Top Languages" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=trippindang&theme=tokyonight&hide_border=false" alt="GitHub Streak" width="100%" />
-</p>
-
----
-
-### Contribution Activity
-
-<p align="center">
-  <img src="https://ashutosh00710.github.io/github-readme-activity-graph/graph?username=trippindang&theme=tokyonight" alt="Contribution Graph" width="100%" />
 </p>

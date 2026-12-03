@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=40&duration=4000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=800&height=100&lines=NICHOLAS+ABEL;by+any+means+necessary+to+whatever+end" alt="Header Nicholas Abel" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=40&duration=4000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=800&height=60&lines=NICHOLAS+ABEL" alt="Nicholas Abel" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=00000000&height=40&text=by%20any%20means%20necessary%20to%20whatever%20end&fontSize=14&fontFamily=Orbitron&fontColor=ffffff&animation=twinkle" alt="Subtitle Floating" />
 </p>
 
 <p align="center">

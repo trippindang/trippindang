@@ -18,7 +18,7 @@
 
 ### About Me
 
-Hey, I'm **Nicholas Abel**. Currently studying Informatics and mostly focusing on **Back-End Development**. I like tinkering with system architecture, building efficient APIs, and making sure everything behind the scenes runs smoothly.
+hey, i'm **Nicholas Abel**. currently studying informatics and mostly focusing on **Back-End Development**. i like tinkering with system architecture, building efficient APIs, and making sure everything behind the scenes runs smoothly.
 
 ---
 

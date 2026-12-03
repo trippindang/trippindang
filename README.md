@@ -1,6 +1,6 @@
 <p align="center">
-  <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=40&duration=4000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=800&height=60&lines=NICHOLAS+ABEL" alt="Nicholas Abel" />
+  <a href="https://capsule-render.vercel.app">
+    <img src="https://capsule-render.vercel.app/api?type=rect&color=00000000&height=60&text=NICHOLAS%20ABEL&fontSize=40&fontFamily=Orbitron&fontColor=ffffff&animation=twinkle" alt="Nicholas Abel Floating" />
   </a>
 </p>
 
@@ -19,10 +19,6 @@
 ### About Me
 
 Hey, I'm **Nicholas Abel**. Currently studying Informatics and mostly focusing on **Back-End Development**. I like tinkering with system architecture, building efficient APIs, and making sure everything behind the scenes runs smoothly.
-
-- **Back-End Systems:** Into database design, REST APIs, and server stuff.
-- **Always Learning:** Constantly picking up new tech and tools to write cleaner code.
-- **Problem Solving:** Enjoy turning messy logic into simple, workable code.
 
 ---
 

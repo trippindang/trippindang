@@ -18,11 +18,11 @@
 
 ### 🚀 About Me
 
-Hey! Gua **Nicholas Abel**, mahasiswa Informatika yang berfokus di dunia **Back-End Development**. Gua suka ngulik arsitektur sistem, ngebangun API yang efisien, dan mastiin alur data di balik layar berjalan cepat serta stabil.
+Hey, I'm **Nicholas Abel**. Currently studying Informatics and mostly focusing on **Back-End Development**. I like tinkering with system architecture, building efficient APIs, and making sure everything behind the scenes runs smoothly.
 
-* ⚙️ **Back-End Architecture:** Tertarik sama perancangan database, RESTful API, dan server management.
-* 🎓 **Continuous Improvement:** Selalu nyoba eksplor teknologi dan framework baru buat ningkatin kodingan gua.
-* 🧩 **Problem Solving:** Suka mecahin alur logika yang kompleks jadi modul-modul kodingan yang bersih (*clean code*).
+* ⚙️ **Back-End Systems:** Into database design, REST APIs, and server stuff.
+* 🎓 **Always Learning:** Constantly picking up new tech and tools to write cleaner code.
+* 🧩 **Problem Solving:** Enjoy turning messy logic into simple, workable code.
 
 ---
 

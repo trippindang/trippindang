@@ -1,9 +1,13 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=40&duration=4000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=800&height=60&lines=NICHOLAS+ABEL" alt="Nicholas Abel" />
+  <a href="https://readme-typing-svg.demolab.com">
+    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=40&duration=4000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=800&height=60&lines=NICHOLAS+ABEL" alt="Nicholas Abel" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=00000000&height=40&text=by%20any%20means%20necessary%20to%20whatever%20end&fontSize=14&fontFamily=Orbitron&fontColor=ffffff&animation=twinkle" alt="Subtitle Floating" />
+  <a href="https://capsule-render.vercel.app">
+    <img src="https://capsule-render.vercel.app/api?type=rect&color=00000000&height=40&text=by%20any%20means%20necessary%20to%20whatever%20end&fontSize=14&fontFamily=Orbitron&fontColor=ffffff&animation=twinkle" alt="Subtitle Floating" />
+  </a>
 </p>
 
 <p align="center">
@@ -55,10 +59,18 @@ Hey, I'm **Nicholas Abel**. Currently studying Informatics and mostly focusing o
 ### GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=trippindang&show_icons=true&theme=dark&bg_color=000000&text_color=ffffff&title_color=ffffff&icon_color=ffffff&border_color=000000&hide_border=true" alt="GitHub Stats" width="49%" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=trippindang&layout=compact&theme=dark&bg_color=000000&text_color=ffffff&title_color=ffffff&icon_color=ffffff&border_color=000000&hide_border=true" alt="Top Languages" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=trippindang&show_icons=true&theme=tokyonight&hide_border=false" alt="GitHub Stats" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=trippindang&layout=compact&theme=tokyonight&hide_border=false" alt="Top Languages" width="49%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=trippindang&theme=dark&background=000000&text=ffffff&currStreakNum=ffffff&sideNums=ffffff&sideTitle=ffffff&fire=ffffff&ring=ffffff&dates=ffffff&border=000000&hide_border=true" alt="GitHub Streak" width="100%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=trippindang&theme=tokyonight&hide_border=false" alt="GitHub Streak" width="100%" />
+</p>
+
+---
+
+### Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=trippindang&theme=tokyonight" alt="Contribution Graph" width="100%" />
 </p>

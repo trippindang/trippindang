@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./header.svg" alt="Nicholas Abel Header" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=40&duration=4000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=800&height=100&lines=NICHOLAS+ABEL;by+any+means+necessary+to+whatever+end" alt="Header Nicholas Abel" />
 </p>
 
 <p align="center">

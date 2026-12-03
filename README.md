@@ -1,7 +1,5 @@
 <p align="center">
-  <a href="https://github.com/trippindang">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=220&section=header&text=NICHOLAS%20ABEL&fontSize=50&fontAlignY=35&animation=twinkle&fontFamily=Orbitron&desc=Nicholas%20Abel&descAlignY=62&descSize=22&fontColor=ffffff" alt="Header Waving Nicholas Abel" />
-  </a>
+  <img src="./header.svg" alt="Nicholas Abel Header" width="100%" />
 </p>
 
 <p align="center">
@@ -53,18 +51,10 @@ Hey, I'm **Nicholas Abel**. Currently studying Informatics and mostly focusing o
 ### GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=trippindang&show_icons=true&theme=dark&bg_color=000000&text_color=ffffff&title_color=ffffff&icon_color=ffffff&border_color=000000&hide_border=true" alt="GitHub Stats" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=trippindang&layout=compact&theme=dark&bg_color=000000&text_color=ffffff&title_color=ffffff&icon_color=ffffff&border_color=000000&hide_border=true" alt="Top Languages" width="49%" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=trippindang&show_icons=true&theme=dark&bg_color=000000&text_color=ffffff&title_color=ffffff&icon_color=ffffff&border_color=000000&hide_border=true" alt="GitHub Stats" width="49%" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=trippindang&layout=compact&theme=dark&bg_color=000000&text_color=ffffff&title_color=ffffff&icon_color=ffffff&border_color=000000&hide_border=true" alt="Top Languages" width="49%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=trippindang&theme=dark&background=000000&text=ffffff&currStreakNum=ffffff&sideNums=ffffff&sideTitle=ffffff&fire=ffffff&border=000000&hide_border=true" alt="GitHub Streak" width="100%" />
-</p>
-
----
-
-### Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=trippindang&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&area=false&hide_border=true" alt="Contribution Graph" width="100%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=trippindang&theme=dark&background=000000&text=ffffff&currStreakNum=ffffff&sideNums=ffffff&sideTitle=ffffff&fire=ffffff&ring=ffffff&dates=ffffff&border=000000&hide_border=true" alt="GitHub Streak" width="100%" />
 </p>

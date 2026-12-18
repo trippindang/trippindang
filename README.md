@@ -64,5 +64,5 @@ hey, i'm **Nicholas Abel**. currently studying informatics and mostly focusing o
 <p>
   <img src="https://skillicons.dev/icons?i=ps,pr,ae" alt="Adobe Photoshop, Premiere Pro, After Effects" height="40"/>
   <img src="https://upload.wikimedia.org/wikipedia/commons/b/b6/Adobe_Photoshop_Lightroom_CC_logo.svg" alt="Adobe Lightroom" width="40" height="40"/>
-  <img src="https://img.shields.io/badge/FL_Studio_2024-000000?style=for-the-badge&logo=flstudio&logoColor=white" alt="FL Studio 2024" height="40"/>
+  <img src="./fl-studio.png" alt="FL Studio 2024" width="40" height="40"/>
 </p>

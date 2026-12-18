@@ -59,3 +59,11 @@ hey, i'm **Nicholas Abel**. currently studying informatics and mostly focusing o
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="vscode" width="40" height="40"/>
 </p>
+
+#### Design Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=ps,pr,ae" alt="Adobe Photoshop, Premiere Pro, After Effects" height="40"/>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/b/b6/Adobe_Photoshop_Lightroom_CC_logo.svg" alt="Adobe Lightroom" width="40" height="40"/>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/e/ea/FL_Studio_icon.svg" alt="FL Studio 2024" width="40" height="40"/>
+</p>
+```[cite: 10]

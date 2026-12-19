@@ -22,6 +22,12 @@ hey, i'm **Nicholas Abel**. currently studying informatics and mostly focusing o
 
 ---
 
+### Currently Learning
+
+still figuring how do Elixir Language work
+
+---
+
 ### Live Portfolio
 
 <p align="center">
